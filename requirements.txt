@@ -1,0 +1,18 @@
+# requirements.txt
+
+# Data processing
+pandas
+yfinance
+scikit-learn
+
+# Tokenization
+tokenizers
+
+# Deep Learning (PyTorch)
+torch
+
+# For Hugging Face App (future)
+gradio 
+matplotlib
+
+joblib

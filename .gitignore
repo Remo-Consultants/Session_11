@@ -1,0 +1,38 @@
+# .gitignore
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data files (generated during runtime)
+data/stock_data.csv
+data/preprocessed_stock_data.csv
+data/tokenizer_sequences.txt
+
+# Trained models and tokenizers (generated during runtime)
+tokenizer/bpe_tokenizer.json
+model/bpe_transformer.pth
+model/*.pt
+model/*.bin
+model/*.safetensors
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor/IDE files
+.cursor/
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+runs/  # For TensorBoard logs
+
+# Jupyter/IPython Notebooks
+.ipynb_checkpoints/
